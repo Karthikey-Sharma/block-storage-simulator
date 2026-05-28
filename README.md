@@ -1,4 +1,4 @@
-# In-Memory File System <br>
+# Block-Storage-Simulator <br>
 A console-based in-memory file system built using core Data Structures like Tree, Trie, HashMap and Algorithms like String Parsing, Recursion, DFS. <br>
 Simulates Unix-like file operations such as `mkdir`, `cd`, `ls`, `touch`, etc. **Without using the actual file system**.<br><br>
 
